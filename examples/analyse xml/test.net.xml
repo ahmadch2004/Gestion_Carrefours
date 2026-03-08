@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-01-14 14:13:15 by Eclipse SUMO netedit Version 1.12.0
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <output>
+        <output-file value="/home/noah/veins-veins-5.2/examples/mon_projet/test.net.xml"/>
+    </output>
+
+    <processing>
+        <offset.disable-normalization value="true"/>
+    </processing>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+    </junctions>
+
+    <report>
+        <aggregate-warnings value="5"/>
+    </report>
+
+</configuration>
+-->
+
+<net version="1.9" junctionCornerDetail="5" limitTurnSpeed="5.50" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="0.00,0.00" convBoundary="-1.17,8.35,95.51,86.11" origBoundary="10000000000.00,10000000000.00,-10000000000.00,-10000000000.00" projParameter="!"/>
+
+    <edge id="-E3" from="J14" to="J15" priority="-1" spreadType="roadCenter">
+        <lane id="-E3_0" index="0" speed="13.89" length="96.67" shape="95.51,57.88 -1.16,58.07"/>
+    </edge>
+    <edge id="-E4" from="J16" to="J17" priority="-1" spreadType="roadCenter">
+        <lane id="-E4_0" index="0" speed="13.89" length="77.70" shape="51.03,8.33 52.00,86.02"/>
+    </edge>
+    <edge id="E3" from="J9" to="J10" priority="-1" spreadType="roadCenter">
+        <lane id="E3_0" index="0" speed="13.89" length="96.67" shape="-1.18,49.67 95.50,49.48"/>
+    </edge>
+    <edge id="E4" from="J11" to="J12" priority="-1" spreadType="roadCenter">
+        <lane id="E4_0" index="0" speed="13.89" length="77.70" shape="43.61,86.13 42.63,8.44"/>
+    </edge>
+
+    <junction id="J10" type="dead_end" x="95.50" y="51.08" incLanes="E3_0" intLanes="" shape="95.49,47.88 95.50,51.08"/>
+    <junction id="J11" type="dead_end" x="45.21" y="86.11" incLanes="" intLanes="" shape="45.21,86.11 42.01,86.15"/>
+    <junction id="J12" type="dead_end" x="44.23" y="8.41" incLanes="E4_0" intLanes="" shape="41.03,8.46 44.23,8.41"/>
+    <junction id="J14" type="dead_end" x="95.51" y="56.28" incLanes="" intLanes="" shape="95.51,56.28 95.52,59.48"/>
+    <junction id="J15" type="dead_end" x="-1.16" y="56.47" incLanes="-E3_0" intLanes="" shape="-1.16,59.67 -1.16,56.47"/>
+    <junction id="J16" type="dead_end" x="49.43" y="8.35" incLanes="" intLanes="" shape="49.43,8.35 52.63,8.31"/>
+    <junction id="J17" type="dead_end" x="50.41" y="86.04" incLanes="-E4_0" intLanes="" shape="53.60,86.00 50.41,86.04"/>
+    <junction id="J9" type="dead_end" x="-1.17" y="51.27" incLanes="" intLanes="" shape="-1.17,51.27 -1.18,48.07"/>
+
+</net>

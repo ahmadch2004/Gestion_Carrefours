@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<launch>
+    <copy file="intelligent_traffic.net.xml"/>
+    <copy file="intelligent_traffic.rou.xml"/>
+    <copy file="123.add.xml"/>
+    
+    <copy file="intelligent_traffic.sumo.cfg" type="config"/>
+</launch>
